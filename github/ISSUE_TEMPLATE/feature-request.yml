@@ -1,0 +1,73 @@
+
+name: Report a Bug
+description: Report a problem in EdgeBubbles on Windows
+title: "[Bug]: "
+labels:
+  - bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve EdgeBubbles.
+
+        Please do not include passwords, private files,
+        personal information, or sensitive screenshots.
+
+  - type: input
+    id: app-version
+    attributes:
+      label: EdgeBubbles Version
+      description: Which version are you using?
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: windows-version
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11
+        - Windows 10
+        - Other / Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem.
+      placeholder: Explain what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can I reproduce this problem?
+      placeholder: |
+        1. Open EdgeBubbles
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: false
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Screenshots or Log Files
+      description: Upload screenshots or relevant logs.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.webp,.log,.txt,.zip"
