@@ -17,6 +17,7 @@ The idea is simple: **organize how you reach your files, not where your files li
 Most desktop organizers create a new place for your files, move them into folders, or ask you to change the way your files are stored💢. Edge Bubbles takes a different approach💚.
 
 - Add desktop items to a bubble and Edge Bubbles hides their desktop icons instead of moving the original files elsewhere.
+![Edge Bubbles interaction](assets/demos/show_02.gif)
 - Add items from other locations and the bubble keeps a reference to them. Their original folders remain untouched.
 - Drag items between bubbles to reorganize your shortcuts without rearranging your disk.
 - Removing an item from a bubble, or restoring everything, brings managed desktop items back using their recorded original Windows visibility attributes.
