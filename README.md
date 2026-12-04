@@ -7,7 +7,7 @@ Your desktop should give you quick access to the things you use, not become a cr
 
 The idea is simple: **organize how you reach your files, not where your files live.**
 
-!(assets/demos/edge-bubbles.gif)
+!(assets/demos/first_show)
 ---
 
 ## What makes Edge Bubbles different?
