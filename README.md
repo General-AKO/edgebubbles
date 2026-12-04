@@ -33,7 +33,7 @@ Create separate bubbles for work, projects, everyday tools, documents, or anythi
 ### 3. You choose how desktop items are hidden.
 
 Windows offers more than one way to control desktop visibility, so Edge Bubbles provides three approaches:
-
+![Edge Bubbles main interface]((assets/demos/Cap 2026-12-04 11-19-20.jpg)
 | Mode | How it works | What to know |
 |---|---|---|
 | **Standard** | Uses the Windows `Hidden` attribute on managed desktop items. | Windows' “Show hidden files” option must be off for the icons to stay hidden. |
@@ -42,6 +42,7 @@ Windows offers more than one way to control desktop visibility, so Edge Bubbles 
 
 Edge Bubbles checks relevant Windows Explorer settings and warns you when a setting conflicts with the selected method. You can change methods without moving your files.
 
+![Edge Bubbles interaction](assets/demos/show_4.gif)
 ### 4. Recovery is part of the design — not an afterthought.
 
 A desktop organizer should never leave you wondering where your icons went. Edge Bubbles keeps a record of the original `Hidden` and `System` attributes for managed desktop items and uses those values when restoring them.
