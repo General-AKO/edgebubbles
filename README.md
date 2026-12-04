@@ -1,6 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/35860162/README.1.md)
-# edgebubbles_Feedback
-Bug reports and feature requests for edgebubbles PC APP
+[README.md](https://github.com/user-attachments/files/35860200/README.md)
 # Edge Bubbles
 
 ### A cleaner desktop — without moving your files.
