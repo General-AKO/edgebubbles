@@ -29,7 +29,7 @@ Instead of taking up space with a permanent dock or another large window, each b
 
 Create separate bubbles for work, projects, everyday tools, documents, or anything else. Give each one its own name and color, arrange it where it feels natural, and keep the desktop itself clear.
 
-![Edge Bubbles interaction](assets/demos/show_03.gif)
+![Edge Bubbles interaction](assets/demos/show_3.gif)
 ### 3. You choose how desktop items are hidden.
 
 Windows offers more than one way to control desktop visibility, so Edge Bubbles provides three approaches:
