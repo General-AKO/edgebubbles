@@ -33,7 +33,7 @@ Create separate bubbles for work, projects, everyday tools, documents, or anythi
 ### 3. You choose how desktop items are hidden.
 
 Windows offers more than one way to control desktop visibility, so Edge Bubbles provides three approaches:
-![Edge Bubbles Screenshot](assets/demos/Cap%202026-12-04%2011-19-20.jpg)
+
 | Mode | How it works | What to know |
 |---|---|---|
 | **Standard** | Uses the Windows `Hidden` attribute on managed desktop items. | Windows' “Show hidden files” option must be off for the icons to stay hidden. |
@@ -42,7 +42,6 @@ Windows offers more than one way to control desktop visibility, so Edge Bubbles 
 
 Edge Bubbles checks relevant Windows Explorer settings and warns you when a setting conflicts with the selected method. You can change methods without moving your files.
 
-![Edge Bubbles interaction](assets/demos/show_4.gif)
 ### 4. Recovery is part of the design — not an afterthought.
 
 A desktop organizer should never leave you wondering where your icons went. Edge Bubbles keeps a record of the original `Hidden` and `System` attributes for managed desktop items and uses those values when restoring them.
@@ -70,6 +69,8 @@ A shortcut may be only a few bytes, while the file or folder it points to may be
 - Scan one bubble or all bubbles, sort the results, and see totals overall and by drive.
 - Start the scan only when you ask, watch its progress, and cancel it at any time. The scan runs in a background thread so the interface stays responsive.
 
+![Edge Bubbles Screenshot](assets/demos/Cap%202026-12-04%2011-19-20.jpg)
+
 The size scanner does not follow symbolic links or directory junctions, helping it avoid loops and duplicate counting through linked folders.
 
 ### A few useful touches
@@ -93,6 +94,8 @@ For supported game shortcuts, Edge Bubbles can:
 - Open that installation folder directly from the shortcut, without first opening the launcher.
 - Use the real game folder in the **Files & Sizes** scan, so the displayed size reflects the installed game rather than the shortcut itself.
 - Work from local launcher metadata; resolving the location does not require Edge Bubbles to launch Steam or Epic Games, or to search the web.
+
+![Edge Bubbles interaction](assets/demos/show_4.gif)
 
 Steam lookup uses its local library and app-manifest files; Epic Games lookup uses its local installation manifests. The current implementation focuses on standard installed-game shortcuts. Manually added non-Steam games and other launchers are not supported by this resolver yet.
 
