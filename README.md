@@ -55,8 +55,6 @@ It also includes several recovery layers:
 
 The main application runs as your normal Windows user. Items on the **Public Desktop** may require administrator permission; that permission is requested only for the operation that needs it, through a limited helper, rather than running the whole application as administrator.
 
-> **A realistic safety note:** Edge Bubbles is designed to avoid changing file contents or locations, but no application that changes Windows visibility settings can honestly promise zero risk. Keep backups of important data as usual. If normal recovery cannot complete, the rescue utility can offer a clearly explained last-resort option; that option may also reveal items you had hidden manually.
-
 ---
 
 ## More than a collection of shortcuts
