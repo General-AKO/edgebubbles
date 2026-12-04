@@ -33,7 +33,7 @@ Create separate bubbles for work, projects, everyday tools, documents, or anythi
 ### 3. You choose how desktop items are hidden.
 
 Windows offers more than one way to control desktop visibility, so Edge Bubbles provides three approaches:
-![Edge Bubbles main interface]((assets/demos/Cap 2026-12-04 11-19-20.jpg)
+![Edge Bubbles Screenshot](assets/demos/Cap%202026-12-04%2011-19-20.jpg)
 | Mode | How it works | What to know |
 |---|---|---|
 | **Standard** | Uses the Windows `Hidden` attribute on managed desktop items. | Windows' “Show hidden files” option must be off for the icons to stay hidden. |
